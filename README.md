@@ -98,11 +98,9 @@ hr-policy-rag-agent/
 │   ├── company_policy_manual.pdf
 │   └── faq.txt
 │
-├── tests/
-│
 ├── requirements.txt
 ├── README.md
-├── .env.example
+├── .env
 └── .gitignore
 ```
 
@@ -113,7 +111,7 @@ hr-policy-rag-agent/
 Clone the repository.
 
 ```bash
-git clone https://github.com/<your-github-username>/hr-policy-rag-agent.git
+git clone https://github.com/cheryvmak/hr-policy-rag-agent.git
 ```
 
 Navigate to the project directory.
