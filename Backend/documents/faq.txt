@@ -1,0 +1,46 @@
+ABC Technologies Frequently Asked Questions
+
+Q: How many annual leave days do employees receive?
+A: Employees receive 21 working days of annual leave.
+
+Q: Can employees work remotely?
+A: Yes. Remote work requires manager approval.
+
+Q: How many sick leave days are allowed?
+A: Employees may take up to 10 working days with medical documentation.
+
+Q: What are the official working hours?
+A: Monday to Friday from 8:30 AM to 5:30 PM.
+
+Q: Can employees install software on company laptops?
+A: No. Unauthorized software installation is prohibited.
+
+Q: How often are performance reviews conducted?
+A: Twice each year.
+
+Q: When should a lost laptop be reported?
+A: Within 24 hours.
+
+Q: How long does expense reimbursement take?
+A: Within 14 business days after approval.
+
+Q: Are AI tools allowed?
+A: Yes, but confidential company information and customer data must not be uploaded.
+
+Q: How much resignation notice is required?
+A: Employees must provide 30 days' written notice.
+
+Q: How long does maternity leave last?
+A: 16 weeks.
+
+Q: What should I do if I receive a suspicious email?
+A: Report it immediately to the security team.
+
+Q: Can personal browsing be done during work?
+A: Limited personal browsing is allowed as long as it does not interfere with work responsibilities.
+
+Q: What happens if company equipment is intentionally damaged?
+A: The employee may be responsible for replacement costs.
+
+Q: Who should employees contact regarding HR issues?
+A: hr@abctech.com
