@@ -156,6 +156,23 @@ Create a `.env` file in the project root.
 
 ```env
 GROQ_API_KEY=your_groq_api_key
+GROQ_MODEL=llama-3.3-70b-versatile
+LLM_TEMPERATURE=0.1
+LLM_MAX_TOKENS=500
+LLM_MAX_RETRIES=3
+
+EMBEDDING_MODEL=sentence-transformers/all-MiniLM-L6-v2
+
+CHROMA_PERSIST_DIR=./chroma_db
+COLLECTION_NAME=documents
+
+CHUNK_SIZE=800
+CHUNK_OVERLAP=150
+
+TOP_K=3
+MAX_DISTANCE_THRESHOLD=0.8
+
+DOCUMENTS_DIR=./documents
 ```
 
 ---
