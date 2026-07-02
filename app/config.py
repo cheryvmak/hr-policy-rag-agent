@@ -10,7 +10,7 @@ class Settings(BaseSettings):
     groq_api_key: str
     groq_model: str = "llama-3.3-70b-versatile"
     llm_temperature: float = 0.1
-    llm_max_tokens: int = 500
+    llm_max_tokens: int = 800
     llm_max_retries: int = 3
 
     # Embeddings
@@ -21,7 +21,7 @@ class Settings(BaseSettings):
     collection_name: str = "documents"
 
     # Chunking
-    chunk_size: int = 500
+    chunk_size: int = 800
     chunk_overlap: int = 150
 
     # Retrieval / guardrails
