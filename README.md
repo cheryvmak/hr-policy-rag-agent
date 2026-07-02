@@ -120,7 +120,6 @@ Navigate to the project directory.
 
 ```bash
 cd hr-policy-rag-agent
-cd backend
 ```
 
 Create a virtual environment.
