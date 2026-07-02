@@ -1,4 +1,3 @@
-````markdown
 # HR Policy Assistant — Context-Aware Document RAG Agent
 
 A **Retrieval-Augmented Generation (RAG)** application that enables users to ask natural language questions about HR policies and company documents while ensuring every response is grounded strictly in the provided documents.
@@ -272,5 +271,4 @@ This project is provided for educational and demonstration purposes.
 
 AI Engineer | Data Scientist | Machine Learning Engineer
 
-GitHub: https://github.com/<your-github-username>
-````
+GitHub: https://github.com/cheryvmak/hr-policy-rag-agent
