@@ -1,4 +1,4 @@
-# HR Policy Assistant — Context-Aware Document RAG Agent
+# HR Policy Assistant : Context-Aware Document RAG Agent
 
 A **Retrieval-Augmented Generation (RAG)** application that enables users to ask natural language questions about HR policies and company documents while ensuring every response is grounded strictly in the provided documents.
 
